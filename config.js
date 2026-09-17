@@ -1,0 +1,22 @@
+window.FV_CONFIG={
+  version:'V7.0.0-supabase-realtime',
+  brand:'FreshVeggies',
+  state:'Maharashtra',
+  country:'India',
+  city:'Buldhana',
+  deliveryAreas:['Buldhana'],
+  deliveryFee:30,
+  freeDeliveryMin:500,
+  codLimit:499.99,
+  adminEmail:'shreedigitech.in@gmail.com',
+  adminWhatsApp:'919404190237',
+  morningSlots:['Early Morning · 6:00 AM–9:00 AM','Morning · 9:00 AM–12:00 PM'],
+  backend:{
+    ENABLE_BACKEND:true,
+    SUPABASE_URL:'https://aqjnyopodslmmfiitkrq.supabase.co',
+    SUPABASE_ANON_KEY:'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImFxam55b3BvZHNsbW1maWl0a3JxIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODkyNTA4MDgsImV4cCI6MjEwNDgyNjgwMH0.OAxEBLhnEFXEnucA721e8U_kDQTDYfsfUpk893fTzmg'
+  },
+  payment:{upiId:'',merchantName:'FreshVeggies',qrEnabled:true},
+  emailjs:{publicKey:'',serviceId:'',templateId:''},
+  razorpayKeyId:''
+};
