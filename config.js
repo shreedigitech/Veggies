@@ -9,7 +9,7 @@ window.FV_CONFIG={
   freeDeliveryMin:500,
   codLimit:499.99,
   adminEmail:'shreedigitech.in@gmail.com',
-  adminWhatsApp:'919404190237',
+  adminWhatsApp:'+919890590237',
   morningSlots:['Early Morning · 6:00 AM–9:00 AM','Morning · 9:00 AM–12:00 PM'],
   backend:{
     ENABLE_BACKEND:true,
