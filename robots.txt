@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shreedigitech.github.io/Veggies/sitemap.xml
